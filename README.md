@@ -39,11 +39,19 @@ Asientos/
 └── README.md
 ```
 
-## Git
+## Git y GitHub Pages
 
-Repositorio inicializado. Para el primer commit:
+Repositorio: [Rolf-droid/asientos-contables](https://github.com/Rolf-droid/asientos-contables)
+
+Sitio publicado (tras activar Pages): **https://rolf-droid.github.io/asientos-contables/**
+
+### Subir cambios (con token en la URL)
 
 ```bash
-git add .
-git commit -m "Proyecto inicial: asientos contables Perú en HTML/JS"
+cd "/Volumes/rolando - Datos/Asientos"
+git push https://TU_TOKEN@github.com/Rolf-droid/asientos-contables.git main
 ```
+
+### Activar GitHub Pages
+
+En GitHub: **Settings → Pages → Build and deployment → Deploy from branch** → rama `main`, carpeta `/ (root)` → Save.
