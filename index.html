@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asientos contables — Perú</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Asientos contables</h1>
+    <p class="subtitulo">Registro de productos según PCGE (Perú) · IGV 18%</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjeta" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Registrar producto</h2>
+      <form id="formulario-producto" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre del producto</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Ej. Laptop HP 15">
+        </div>
+
+        <div class="campo">
+          <label for="costo">Costo / precio base (S/)</label>
+          <input type="number" id="costo" name="costo" required min="0.01" step="0.01" placeholder="100.00">
+          <span class="ayuda">Monto sin IGV (base imponible)</span>
+        </div>
+
+        <div class="campo">
+          <span class="etiqueta-grupo">Tipo de operación</span>
+          <div class="opciones-tipo">
+            <label class="opcion-radio">
+              <input type="radio" name="tipo" value="venta" checked>
+              <span>Venta</span>
+            </label>
+            <label class="opcion-radio">
+              <input type="radio" name="tipo" value="compra">
+              <span>Compra</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primario">Generar asiento contable</button>
+      </form>
+    </section>
+
+    <section class="tarjeta" aria-labelledby="titulo-asiento">
+      <h2 id="titulo-asiento">Asiento generado</h2>
+      <div id="asiento-actual" class="vacio">
+        <p>Complete el formulario para ver el asiento contable.</p>
+      </div>
+    </section>
+
+    <section class="tarjeta" aria-labelledby="titulo-listado">
+      <div class="cabecera-listado">
+        <h2 id="titulo-listado">Historial de asientos</h2>
+        <button type="button" id="btn-limpiar" class="btn-secundario" hidden>Limpiar historial</button>
+      </div>
+      <div id="listado-asientos" class="vacio">
+        <p>No hay asientos registrados.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Cuentas según Plan Contable General Empresarial (PCGE). Solo referencia educativa.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
